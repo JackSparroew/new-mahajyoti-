@@ -1,0 +1,181 @@
+<!DOCTYPE html>
+<html lang="mr">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>महाज्योती - महात्मा ज्योतिबा फुले संशोधन व प्रशिक्षण संस्था</title>
+  <script src="https://cdn.tailwindcss.com"></script>
+  <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.4.0/css/all.min.css">
+  <link rel="stylesheet" href="style.css">
+  <link rel="stylesheet" href="footer/footer.css">
+</head>
+<body>
+
+  <!-- =========================================================
+       1. TOP BAR SECTION (वरची पट्टी: शासन माहिती व भाषा स्विच)
+       ========================================================= -->
+  <div id="section-1-top-bar" class="header-top-bar">
+    <div class="header-top-bar-inner">
+
+      <div class="header-top-left">
+        <span class="header-gov-badge">
+          <i class="fa-solid fa-landmark"></i>
+        </span>
+        <span id="header-gov-label" class="header-gov-title">महाराष्ट्र शासन</span>
+        <span class="header-bar-sep">|</span>
+        <span id="header-dept-label" class="header-dept-pill">इतर मागास बहुजन कल्याण विभाग</span>
+      </div>
+
+      <div class="header-top-right">
+        <div class="header-social-links" aria-label="Social Media Links">
+          <a href="#" class="header-social-btn" title="Facebook" aria-label="Facebook">
+            <i class="fa-brands fa-facebook-f"></i>
+          </a>
+          <a href="#" class="header-social-btn" title="X (Twitter)" aria-label="Twitter">
+            <i class="fa-brands fa-x-twitter"></i>
+          </a>
+          <a href="#" class="header-social-btn" title="YouTube" aria-label="YouTube">
+            <i class="fa-brands fa-youtube"></i>
+          </a>
+          <a href="#" class="header-social-btn" title="Instagram" aria-label="Instagram">
+            <i class="fa-brands fa-instagram"></i>
+          </a>
+        </div>
+
+        <div class="header-lang-switch" role="group" aria-label="Language Switcher">
+          <button type="button" id="header-btn-en" class="header-lang-btn" onclick="setHeaderLanguage('en')">English</button>
+          <button type="button" id="header-btn-mr" class="header-lang-btn active" onclick="setHeaderLanguage('mr')">मराठी</button>
+        </div>
+      </div>
+
+    </div>
+  </div>
+
+  <!-- =========================================================
+       2. MAIN HEADER BANNER SECTION (टॉप बार खालील मुख्य बॅनर)
+       ========================================================= -->
+  <header id="section-2-main-header" class="main-header-banner">
+    <div class="main-header-inner">
+
+      <!-- डावी बाजू: शासन चिन्ह व संस्थेचे नाव -->
+      <div class="header-brand-left">
+        <div class="gov-emblem-box">
+          <img
+            src="public/image/emblem.png"
+            alt="महाराष्ट्र शासन चिन्ह"
+            class="gov-emblem-img"
+            onerror="this.style.display='none'"
+          >
+          <span class="gov-emblem-caption">महाराष्ट्र शासन</span>
+        </div>
+
+        <div class="institute-titles">
+          <h1 id="institute-name" class="text-lg font-extrabold leading-snug tracking-tight text-slate-900 md:text-2xl">महात्मा ज्योतिबा फुले संशोधन व प्रशिक्षण संस्था (महाज्योती)</h1>
+          <p id="institute-subtitle" class="mt-1 text-xs font-medium leading-relaxed text-slate-600 md:text-sm">महाराष्ट्र शासनाच्या इतर मागास बहुजन कल्याण विभागाची स्वायत्त संस्था</p>
+        </div>
+      </div>
+
+      <!-- उजवी बाजू: प्रतिमा व महाज्योती लोगो -->
+      <div class="header-brand-right">
+        <img
+          src="public/image/phule-couple.png"
+          alt="महात्मा फुले व क्रांतीज्योती सावित्रीबाई फुले"
+          class="tribute-img"
+          onerror="this.style.display='none'"
+        >
+        <img
+          src="public/image/mahajyoti-logo.jpg"
+          alt="महाज्योती ज्ञानदीप समतेचा लोगो"
+          class="mahajyoti-seal-img"
+          onerror="this.style.display='none'"
+        >
+      </div>
+
+    </div>
+  </header>
+
+  <nav class="site-navigation" aria-label="Main navigation">
+    <div class="navigation-primary">
+      <a class="navigation-link current" href="#home">Home</a>
+      <a class="navigation-link" href="#about-us">About Us</a>
+      <a class="navigation-link" href="#schemes">Schemes</a>
+      <a class="navigation-link" href="#notice-board">Notice Board</a>
+      <a class="navigation-link" href="#tenders">Tenders</a>
+      <a class="navigation-link" href="#other-information">Other Information</a>
+      <a class="navigation-link" href="#media-gallery">Media Gallery</a>
+      <a class="navigation-link" href="#important-links">Important Links</a>
+      <a class="navigation-link" href="#feedback">Feedback</a>
+      <a class="navigation-link" href="#e-office">E-Office for Employees</a>
+    </div>
+    <div class="navigation-secondary" aria-label="More resources">
+      <a class="navigation-sublink" href="#service-pledge">Service Pledge Campaign</a>
+      <a class="navigation-sublink" href="#digital-courses">Free Digital Courses</a>
+      <a class="navigation-sublink" href="#digital-library">Free Digital Library</a>
+      <a class="navigation-sublink" href="#mahajyoti-alumni">MAHAJYOTI Alumni</a>
+      <a class="navigation-sublink" href="#contact">Contact</a>
+    </div>
+  </nav>
+
+  <!-- =========================================================
+       3. MAIN CONTENT SECTION (मुख्य मजकूर विभाग)
+       ========================================================= -->
+  <main id="section-3-main-content" class="main-content"></main>
+
+  <!-- =========================================================
+       4. FOOTER SLOT SECTION (फूटर लोड होण्याची जागा)
+       ========================================================= -->
+  <div id="section-4-footer-slot">
+    <div id="footer-slot"></div>
+  </div>
+
+  <!-- =========================================================
+       5. SCRIPTS SECTION (भाषा बदल व फूटर लोडर स्क्रिप्ट)
+       ========================================================= -->
+  <script>
+    function setHeaderLanguage(lang) {
+      const govLabel = document.getElementById('header-gov-label');
+      const deptLabel = document.getElementById('header-dept-label');
+      const emblemCaption = document.querySelector('.gov-emblem-caption');
+      const instituteName = document.getElementById('institute-name');
+      const instituteSubtitle = document.getElementById('institute-subtitle');
+      const btnEn = document.getElementById('header-btn-en');
+      const btnMr = document.getElementById('header-btn-mr');
+
+      if (!govLabel || !deptLabel || !btnEn || !btnMr) return;
+
+      if (lang === 'en') {
+        govLabel.textContent = 'Government of Maharashtra';
+        deptLabel.textContent = 'Other Backward Bahujan Welfare Department';
+        if (emblemCaption) emblemCaption.textContent = 'Government of Maharashtra';
+        if (instituteName) instituteName.textContent = 'Mahatma Jyotiba Phule Research and Training Institute (Mahajyoti)';
+        if (instituteSubtitle) instituteSubtitle.textContent = 'An autonomous institute of the Other Backward Bahujan Welfare Department, Government of Maharashtra';
+        btnEn.classList.add('active');
+        btnMr.classList.remove('active');
+        document.documentElement.lang = 'en';
+      } else {
+        govLabel.textContent = 'महाराष्ट्र शासन';
+        deptLabel.textContent = 'इतर मागास बहुजन कल्याण विभाग';
+        if (emblemCaption) emblemCaption.textContent = 'महाराष्ट्र शासन';
+        if (instituteName) instituteName.textContent = 'महात्मा ज्योतिबा फुले संशोधन व प्रशिक्षण संस्था (महाज्योती)';
+        if (instituteSubtitle) instituteSubtitle.textContent = 'महाराष्ट्र शासनाच्या इतर मागास बहुजन कल्याण विभागाची स्वायत्त संस्था';
+        btnMr.classList.add('active');
+        btnEn.classList.remove('active');
+        document.documentElement.lang = 'mr';
+      }
+    }
+
+    fetch('footer/footer.html')
+      .then(res => res.text())
+      .then(html => {
+        const parser = new DOMParser();
+        const doc = parser.parseFromString(html, 'text/html');
+        const footerEl = doc.querySelector('footer');
+        if (footerEl) {
+          document.getElementById('footer-slot').innerHTML = footerEl.outerHTML;
+        }
+      })
+      .catch(() => {});
+  </script>
+
+</body>
+</html>

@@ -1,0 +1,371 @@
+/* =========================================================
+   1. BASE & RESET (मूलभूत मांडणी व रीसेट)
+   ========================================================= */
+* {
+  box-sizing: border-box;
+  margin: 0;
+  padding: 0;
+}
+
+body {
+  font-family: "Segoe UI", system-ui, -apple-system, sans-serif;
+  background-color: #f8fafc;
+  color: #1f2937;
+}
+
+/* =========================================================
+   2. TOP BAR STYLES (सॅफ्रॉन स्ट्रिप, ग्रेडियंट व ग्लो टॉप बार)
+   ========================================================= */
+.header-top-bar {
+  position: relative;
+  background: linear-gradient(90deg, #071930 0%, #0d2b52 50%, #071930 100%);
+  color: #ffffff;
+  border-bottom: 1px solid rgba(255, 255, 255, 0.12);
+  box-shadow: 0 4px 14px rgba(7, 25, 48, 0.25);
+  padding: 10px 20px 10px 26px;
+}
+
+.header-top-bar::before {
+  content: "";
+  position: absolute;
+  top: 0;
+  left: 0;
+  width: 6px;
+  height: 100%;
+  background: linear-gradient(180deg, #f59456 0%, #e07a3f 55%, #c25b22 100%);
+}
+
+.header-top-bar-inner {
+  max-width: 1360px;
+  margin: 0 auto;
+  display: flex;
+  align-items: center;
+  justify-content: space-between;
+  gap: 14px;
+  flex-wrap: wrap;
+}
+
+.header-top-left {
+  display: flex;
+  align-items: center;
+  gap: 10px;
+  font-size: 14px;
+  flex-wrap: wrap;
+}
+
+.header-gov-badge {
+  width: 32px;
+  height: 32px;
+  border-radius: 8px;
+  background: linear-gradient(135deg, rgba(224, 122, 63, 0.26), rgba(224, 122, 63, 0.08));
+  border: 1px solid rgba(244, 140, 78, 0.65);
+  box-shadow: inset 0 1px 0 rgba(255, 255, 255, 0.18), 0 2px 6px rgba(0, 0, 0, 0.25);
+  display: inline-flex;
+  align-items: center;
+  justify-content: center;
+  color: #ffa36b;
+  font-size: 14px;
+}
+
+.header-gov-title {
+  font-weight: 700;
+  color: #ffffff;
+  letter-spacing: 0.25px;
+}
+
+.header-bar-sep {
+  color: rgba(203, 213, 225, 0.4);
+}
+
+.header-dept-pill {
+  background: linear-gradient(90deg, rgba(255, 255, 255, 0.12), rgba(255, 255, 255, 0.06));
+  border: 1px solid rgba(255, 255, 255, 0.2);
+  box-shadow: inset 0 1px 0 rgba(255, 255, 255, 0.12);
+  color: #f1f5f9;
+  font-size: 12.5px;
+  font-weight: 500;
+  padding: 4px 12px;
+  border-radius: 999px;
+}
+
+.header-top-right {
+  display: flex;
+  align-items: center;
+  gap: 14px;
+  flex-wrap: wrap;
+}
+
+.header-social-links {
+  display: flex;
+  align-items: center;
+  gap: 7px;
+}
+
+.header-social-btn {
+  width: 30px;
+  height: 30px;
+  border-radius: 7px;
+  border: 1px solid rgba(255, 255, 255, 0.18);
+  background: rgba(255, 255, 255, 0.07);
+  color: #f8fafc;
+  display: inline-flex;
+  align-items: center;
+  justify-content: center;
+  text-decoration: none;
+  font-size: 13px;
+  transition: transform 0.2s ease, background 0.2s ease, box-shadow 0.2s ease, border-color 0.2s ease;
+}
+
+.header-social-btn:hover {
+  background: linear-gradient(135deg, #f28849, #d4682b);
+  border-color: #ffb080;
+  color: #ffffff;
+  transform: translateY(-1px);
+  box-shadow: 0 0 12px rgba(224, 122, 63, 0.65), 0 4px 10px rgba(0, 0, 0, 0.25);
+}
+
+.header-lang-switch {
+  display: inline-flex;
+  align-items: center;
+  gap: 3px;
+  background: rgba(255, 255, 255, 0.08);
+  border: 1px solid rgba(255, 255, 255, 0.18);
+  border-radius: 999px;
+  padding: 2px;
+}
+
+.header-lang-btn {
+  background: transparent;
+  border: none;
+  color: #cbd5e1;
+  font-size: 12.5px;
+  font-weight: 600;
+  cursor: pointer;
+  padding: 4px 11px;
+  border-radius: 999px;
+  transition: all 0.2s ease;
+}
+
+.header-lang-btn:hover {
+  color: #ffffff;
+  text-shadow: 0 0 8px rgba(255, 255, 255, 0.45);
+}
+
+.header-lang-btn.active {
+  background: linear-gradient(135deg, #f28849, #cf6427);
+  color: #ffffff;
+  box-shadow: 0 0 10px rgba(224, 122, 63, 0.55);
+}
+
+/* =========================================================
+   3. MAIN HEADER BANNER (मुख्य हेडर बॅनर व खालची बॉर्डर)
+   ========================================================= */
+.main-header-banner {
+  background-color: #ffffff;
+  border-bottom: 2px solid #d4942a;
+  padding: 12px 24px;
+  box-shadow: 0 2px 6px rgba(15, 37, 71, 0.05);
+}
+
+.main-header-inner {
+  max-width: 1360px;
+  margin: 0 auto;
+  display: flex;
+  align-items: center;
+  justify-content: space-between;
+  gap: 24px;
+}
+
+/* =========================================================
+   4. HEADER LEFT & RIGHT BRANDING
+      (डावीकडे शासन चिन्ह व नाव, उजवीकडे प्रतिमा व लोगो)
+   ========================================================= */
+.header-brand-left {
+  display: flex;
+  align-items: center;
+  gap: 16px;
+  flex: 1 1 auto;
+  min-width: 0;
+}
+
+.gov-emblem-box {
+  display: flex;
+  flex-direction: column;
+  align-items: center;
+  justify-content: center;
+  min-width: 56px;
+}
+
+.gov-emblem-img {
+  width: 44px;
+  height: 44px;
+  object-fit: contain;
+}
+
+.gov-emblem-caption {
+  font-size: 10px;
+  font-weight: 700;
+  color: #111827;
+  margin-top: 2px;
+  white-space: nowrap;
+}
+
+.institute-titles {
+  display: flex;
+  flex-direction: column;
+  gap: 2px;
+  min-width: 0;
+}
+
+.header-brand-right {
+  display: flex;
+  align-items: center;
+  justify-content: flex-end;
+  gap: 12px;
+  flex: 0 0 auto;
+}
+
+.tribute-img {
+  width: 172px;
+  height: 122px;
+  object-fit: contain;
+}
+
+.mahajyoti-seal-img {
+  width: 118px;
+  height: 122px;
+  object-fit: contain;
+}
+
+.site-navigation {
+  position: relative;
+  overflow-x: auto;
+  background: linear-gradient(110deg, #102d70 0%, #1748a8 48%, #12377f 100%);
+  color: #fff;
+  border-bottom: 3px solid #f2a33a;
+  box-shadow: 0 8px 20px rgba(13, 37, 87, .2);
+  scrollbar-width: thin;
+  scrollbar-color: rgba(255,255,255,.45) #12377f;
+}
+
+.navigation-primary,
+.navigation-secondary {
+  width: max-content;
+  min-width: 100%;
+  display: flex;
+  align-items: center;
+  justify-content: space-between;
+  gap: 8px;
+  padding: 5px 22px;
+}
+
+.navigation-primary { min-height: 46px; }
+.navigation-secondary {
+  min-height: 35px;
+  padding: 0 22px 8px;
+  justify-content: flex-start;
+  gap: 10px;
+}
+
+.navigation-link,
+.navigation-sublink {
+  color: rgba(255,255,255,.94);
+  text-decoration: none;
+  white-space: nowrap;
+  font-family: "Segoe UI", system-ui, sans-serif;
+  font-size: 13px;
+  font-weight: 650;
+  letter-spacing: .1px;
+  padding: 9px 10px;
+  border: 1px solid transparent;
+  border-radius: 9px;
+  transition: color .18s ease, background .18s ease, border-color .18s ease, transform .18s ease;
+}
+
+.navigation-link:hover,
+.navigation-link:focus-visible {
+  color: #fff;
+  background: rgba(255,255,255,.12);
+  border-color: rgba(255,255,255,.16);
+  transform: translateY(-1px);
+}
+
+.navigation-link.current {
+  color: #142d60;
+  background: linear-gradient(135deg, #ffd58b, #f4a544);
+  box-shadow: 0 3px 10px rgba(7, 20, 52, .22);
+}
+
+.navigation-sublink {
+  color: #e1ebff;
+  font-size: 12px;
+  font-weight: 550;
+  padding: 5px 10px;
+  border-radius: 999px;
+  transition: color .18s ease, background .18s ease;
+}
+
+.navigation-sublink:hover,
+.navigation-sublink:focus-visible {
+  color: #fff;
+  background: rgba(255,255,255,.13);
+}
+
+.navigation-link:focus-visible,
+.navigation-sublink:focus-visible {
+  outline: 2px solid #fff;
+  outline-offset: 3px;
+  border-radius: 2px;
+}
+
+/* =========================================================
+   5. MAIN CONTENT & FOOTER SLOT
+   ========================================================= */
+.main-content {
+  min-height: 200px;
+}
+
+#footer-slot {
+  width: 100%;
+}
+
+/* =========================================================
+   6. MOBILE RESPONSIVE STYLES (मोबाईलसाठी मांडणी)
+   ========================================================= */
+@media (max-width: 768px) {
+  .main-header-banner {
+    padding: 12px 14px;
+  }
+
+  .main-header-inner {
+    flex-wrap: wrap;
+    justify-content: center;
+  }
+
+  .header-brand-left {
+    flex-basis: 100%;
+  }
+
+  .header-brand-right {
+    width: 100%;
+    justify-content: center;
+  }
+
+  .navigation-primary,
+  .navigation-secondary {
+    justify-content: flex-start;
+    gap: 4px;
+    padding-left: 12px;
+    padding-right: 12px;
+  }
+
+  .tribute-img {
+    width: 132px;
+    height: 92px;
+  }
+
+  .mahajyoti-seal-img {
+    width: 90px;
+    height: 92px;
+  }
+}

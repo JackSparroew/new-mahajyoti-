@@ -1,0 +1,206 @@
+/* =========================================================
+   1. MAIN HEADER BANNER SECTION (मुख्य हेडर बॅनर व खालची बॉर्डर)
+   ========================================================= */
+.main-header-banner {
+  background-color: #ffffff;
+  border-bottom: 2px solid #d4942a;
+  padding: 12px 24px;
+  box-shadow: 0 2px 6px rgba(15, 37, 71, 0.05);
+  font-family: "Segoe UI", system-ui, -apple-system, sans-serif;
+}
+
+.main-header-inner {
+  max-width: 1360px;
+  margin: 0 auto;
+  display: flex;
+  align-items: center;
+  justify-content: space-between;
+  gap: 24px;
+}
+
+/* =========================================================
+   2. LEFT SIDE: EMBLEM & INSTITUTE TITLE
+      (डावी बाजू: शासन चिन्ह व महाज्योती संस्थेची माहिती)
+   ========================================================= */
+.header-brand-left {
+  display: flex;
+  align-items: center;
+  gap: 16px;
+  flex: 1 1 auto;
+  min-width: 0;
+}
+
+.gov-emblem-box {
+  display: flex;
+  flex-direction: column;
+  align-items: center;
+  justify-content: center;
+  min-width: 56px;
+}
+
+.gov-emblem-img {
+  width: 44px;
+  height: 44px;
+  object-fit: contain;
+}
+
+.gov-emblem-caption {
+  font-size: 10px;
+  font-weight: 700;
+  color: #111827;
+  margin-top: 2px;
+  white-space: nowrap;
+}
+
+.institute-titles {
+  display: flex;
+  flex-direction: column;
+  gap: 2px;
+  min-width: 0;
+}
+
+/* =========================================================
+   3. RIGHT SIDE: LOGOS & EMBLEMS
+      (उजवी बाजू: प्रतिमा व महाज्योती लोगो)
+   ========================================================= */
+.header-brand-right {
+  display: flex;
+  align-items: center;
+  justify-content: flex-end;
+  gap: 12px;
+  flex: 0 0 auto;
+}
+
+.tribute-img {
+  width: 172px;
+  height: 122px;
+  object-fit: contain;
+}
+
+.mahajyoti-seal-img {
+  width: 118px;
+  height: 122px;
+  object-fit: contain;
+}
+
+.site-navigation {
+  position: relative;
+  overflow-x: auto;
+  background: linear-gradient(110deg, #102d70 0%, #1748a8 48%, #12377f 100%);
+  color: #fff;
+  border-bottom: 3px solid #f2a33a;
+  box-shadow: 0 8px 20px rgba(13, 37, 87, .2);
+  scrollbar-width: thin;
+  scrollbar-color: rgba(255,255,255,.45) #12377f;
+}
+
+.navigation-primary,
+.navigation-secondary {
+  width: max-content;
+  min-width: 100%;
+  display: flex;
+  align-items: center;
+  justify-content: space-between;
+  gap: 8px;
+  padding: 5px 22px;
+}
+
+.navigation-primary { min-height: 46px; }
+.navigation-secondary {
+  min-height: 35px;
+  padding: 0 22px 8px;
+  justify-content: flex-start;
+  gap: 10px;
+}
+
+.navigation-link,
+.navigation-sublink {
+  color: rgba(255,255,255,.94);
+  text-decoration: none;
+  white-space: nowrap;
+  font-family: "Segoe UI", system-ui, sans-serif;
+  font-size: 13px;
+  font-weight: 650;
+  letter-spacing: .1px;
+  padding: 9px 10px;
+  border: 1px solid transparent;
+  border-radius: 9px;
+  transition: color .18s ease, background .18s ease, border-color .18s ease, transform .18s ease;
+}
+
+.navigation-link:hover,
+.navigation-link:focus-visible {
+  color: #fff;
+  background: rgba(255,255,255,.12);
+  border-color: rgba(255,255,255,.16);
+  transform: translateY(-1px);
+}
+
+.navigation-link.current {
+  color: #142d60;
+  background: linear-gradient(135deg, #ffd58b, #f4a544);
+  box-shadow: 0 3px 10px rgba(7, 20, 52, .22);
+}
+
+.navigation-sublink {
+  color: #e1ebff;
+  font-size: 12px;
+  font-weight: 550;
+  padding: 5px 10px;
+  border-radius: 999px;
+  transition: color .18s ease, background .18s ease;
+}
+
+.navigation-sublink:hover,
+.navigation-sublink:focus-visible {
+  color: #fff;
+  background: rgba(255,255,255,.13);
+}
+
+.navigation-link:focus-visible,
+.navigation-sublink:focus-visible {
+  outline: 2px solid #fff;
+  outline-offset: 3px;
+  border-radius: 2px;
+}
+
+/* =========================================================
+   4. MOBILE RESPONSIVE STYLES (मोबाईलसाठी मांडणी)
+   ========================================================= */
+@media (max-width: 768px) {
+  .main-header-banner {
+    padding: 12px 14px;
+  }
+
+  .main-header-inner {
+    flex-wrap: wrap;
+    justify-content: center;
+  }
+
+  .header-brand-left {
+    flex-basis: 100%;
+  }
+
+  .header-brand-right {
+    width: 100%;
+    justify-content: center;
+  }
+
+  .navigation-primary,
+  .navigation-secondary {
+    justify-content: flex-start;
+    gap: 4px;
+    padding-left: 12px;
+    padding-right: 12px;
+  }
+
+  .tribute-img {
+    width: 132px;
+    height: 92px;
+  }
+
+  .mahajyoti-seal-img {
+    width: 90px;
+    height: 92px;
+  }
+}
